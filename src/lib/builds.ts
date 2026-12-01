@@ -30,7 +30,7 @@ export const buildPages: BuildPage[] = [
     clip: 'by1-batcar', clipLabel: 'Gaurav driving the BY1 car',
     status: 'In progress', year: '2026',
     stack: ['Babylon.js', 'Havok physics', 'Mixamo', 'Meshy', 'TypeScript'],
-    facts: [['Role', 'Everything: concept, story, code, assets'], ['Modes', 'Drive · Turret · Sentry'], ['Scope', 'First game, five to six stages planned']],
+    facts: [['Role', 'Everything: concept, story, code, assets'], ['Modes', 'Pursuit · Tank · Sentry · On foot'], ['Scope', 'First game, five to six stages planned']],
     what: [
       'My first game. A courier in a half-ruined cyberpunk world carries a message for the last AI that stayed loyal to people. The car he is given is also his weapon, and it evolves to whatever the terrain throws at it.',
       'The first stage is an industrial city with highways and flyovers where the car can get lost in traffic. Each stage is meant to end on a view worth stopping for.',
@@ -42,6 +42,10 @@ export const buildPages: BuildPage[] = [
       { title: 'Stages as set pieces', body: 'Each stage is a different kind of world with its own boss. The car is at roughly half of its planned powers; the rest arrive stage by stage.' },
     ],
     screens: [
+      { src: 'builds/by1-batcar/08-showroom-pursuit.jpg', caption: 'The showroom: the BY1 Mk1 on a podium in pursuit form, with every control in the game available as a button.' },
+      { src: 'builds/by1-batcar/09-showroom-tank.jpg', caption: 'Battle mode in the showroom. Hatches open, the turret lifts and the wheels push out in 1.6 seconds.' },
+      { src: 'builds/by1-batcar/10-showroom-ch1.jpg', caption: 'Ch1, the courier, with his move list on the right. Every move can be played from the page.' },
+      { src: 'builds/by1-batcar/11-characters-roster.jpg', caption: 'The character roster: eleven characters on a turntable, each with its own clips.' },
       { src: 'builds/by1-batcar/02-pursuit-road.jpg', caption: 'Pursuit mode on the road into the Factory zone. The HUD keeps mode, drone state and speed at the edges so the road stays clear.' },
       { src: 'builds/by1-batcar/03-factory-approach.jpg', caption: 'Coming into the Factory zone at speed, afterburner on.' },
       { src: 'builds/by1-batcar/04-tank-lock-fire.jpg', caption: 'Tank mode: the car stops, the weapons come up, and the reticle locks targets before firing.' },
@@ -50,8 +54,8 @@ export const buildPages: BuildPage[] = [
       { src: 'builds/by1-batcar/07-on-foot.jpg', caption: 'On foot: stepping out of the car mid-fight, with the drone as escort.' },
       { src: 'builds/by1-batcar/01-ch1-turnaround.jpg', caption: 'Ch1 turnaround: the courier, with the cybernetic arm and the core on his chest.' },
     ],
-    links: [], // TODO: playable link when the first stage is ready
-    note: 'Being built on evenings. No public build yet; a first playable stage is the next milestone.',
+    links: [{ label: 'Open the showroom', href: 'https://by1-showroom.vercel.app' }, { label: 'Ch1, the courier', href: 'https://by1-showroom.vercel.app/ch1' }, { label: 'All characters', href: 'https://by1-showroom.vercel.app/characters' }],
+    note: 'Being built on evenings. The showroom is live: you can drive the car and play every character move. A first full stage is the next milestone.',
   },
   {
     slug: 'skyflap',
