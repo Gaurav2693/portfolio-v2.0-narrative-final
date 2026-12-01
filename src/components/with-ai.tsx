@@ -4,7 +4,7 @@ import { Reveal } from '@/components/reveal';
 import { Clip } from '@/components/clip';
 import { SectionLabel } from '@/components/chrome';
 
-// "How I work with AI" — a four-stage pipeline. AI shows up as tools with a job,
+// "How I work" — a four-stage pipeline. AI shows up as tools with a job,
 // the way Figma does, and each stage ends on the decision that stays with me.
 // To use real brand marks later: give Tool an `icon` and render it before the name.
 
@@ -12,27 +12,27 @@ type ToolTag = { name: string; job: string; mine?: boolean };
 
 const stages: { title: string; line: string; tools: ToolTag[]; decide: string }[] = [
   {
-    title: 'Frame',
-    line: 'Brief, constraints, information architecture. Written by me before any model sees it.',
-    tools: [{ name: 'Me', job: 'brief + IA', mine: true }, { name: 'Figma', job: 'structure' }, { name: 'Claude', job: 'sparring' }],
-    decide: 'What we are solving, and what is out of scope.',
+    title: 'Understand',
+    line: 'Talk to the people who use it and read the data underneath it. The brief and the structure are written by me before any model sees them.',
+    tools: [{ name: 'Me', job: 'research + brief', mine: true }, { name: 'Figma', job: 'flows · structure' }, { name: 'Claude', job: 'synthesis · sparring' }],
+    decide: 'What we are solving, for whom, and what is out of scope.',
   },
   {
-    title: 'Route',
-    line: 'Each task goes to the model built for it. Same brief to two models when the answer matters; keep the better reasoning.',
-    tools: [{ name: 'Claude', job: 'code · structure' }, { name: 'GPT', job: 'images · frames' }, { name: 'Haiku-class', job: 'drafts · bulk' }, { name: 'Opus-class', job: 'architecture' }],
-    decide: 'Which model, at what cost, for which step.',
+    title: 'Explore',
+    line: 'Several directions, quickly. At least four worked variants per problem; when the answer matters, the same brief goes to two models and I keep the better reasoning.',
+    tools: [{ name: 'Figma', job: 'screens · states' }, { name: 'Figma Make', job: 'quick variants' }, { name: 'Claude', job: 'alternatives' }, { name: 'GPT', job: 'images' }],
+    decide: 'Which direction is worth testing, and what it will cost to build.',
   },
   {
-    title: 'Build',
-    line: 'Prototype in code. The model scaffolds; I own interaction, hierarchy, and the cuts.',
-    tools: [{ name: 'Claude Code', job: 'scaffold' }, { name: 'React · Three.js', job: 'the thing' }, { name: 'Me', job: 'taste · cuts', mine: true }],
+    title: 'Prototype',
+    line: 'I use AI to prototype in code, so reviews and tests happen on something that behaves. The model scaffolds; interaction, hierarchy and the cuts are mine.',
+    tools: [{ name: 'Claude', job: 'code' }, { name: 'Figma Make', job: 'flows' }, { name: 'GPT', job: 'assets' }, { name: 'Me', job: 'taste · cuts', mine: true }],
     decide: 'A working thing settles the argument. I argue with working things.',
   },
   {
     title: 'Ship',
-    line: 'Deploy, trace the cost, say what shipped and what did not.',
-    tools: [{ name: 'Vercel', job: 'deploy' }, { name: 'Langfuse', job: 'traces · cost' }, { name: 'Me', job: 'status', mine: true }],
+    line: 'Stay through the build with engineering, check what shipped against what was meant, and say where every number came from.',
+    tools: [{ name: 'Design system', job: 'handoff' }, { name: 'Engineering', job: 'build · QA' }, { name: 'Me', job: 'status', mine: true }],
     decide: 'Shipped, in progress, proposed. Never blurred.',
   },
 ];
@@ -55,9 +55,9 @@ export function WithAI() {
     <section id="with-ai" className="border-t border-line py-14">
       <div className="grid items-end gap-6 md:grid-cols-[1fr_auto]">
         <Reveal>
-          <SectionLabel number="04">How I work with AI</SectionLabel>
+          <SectionLabel number="04">How I work</SectionLabel>
           <p className="-mt-3 max-w-[56ch] text-base leading-7 text-ink-2">
-            AI is a tool with a job, like Figma. Routing work between models is systems thinking: cost, latency and quality are a budget, not a vibe. RONIN is this habit turned into software.
+            Research first, then a prototype people can click. AI is a tool with a job, like Figma: it speeds up exploring and prototyping, and each stage ends on a decision that stays with me.
           </p>
         </Reveal>
         <Reveal className="-mb-4 justify-self-center md:justify-self-end"><Clip name="3d-play" label="Gaurav juggling a cube, a sphere and a small terrain tile" className="size-36 md:size-40" /></Reveal>

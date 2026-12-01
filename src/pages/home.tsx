@@ -8,7 +8,7 @@ import { Reveal } from '@/components/reveal';
 import { Clip } from '@/components/clip';
 import { WithAI } from '@/components/with-ai';
 import { Page, SectionLabel, action, link } from '@/components/chrome';
-import { site, caseStudies, builds, earlier } from '@/lib/site';
+import { site, caseStudies, builds, earlier, tools } from '@/lib/site';
 import { asset } from '@/lib/assets';
 import { buildPages } from '@/lib/builds';
 
@@ -141,10 +141,23 @@ export default function Home() {
 
       <WithAI />
 
+      {/* ── Tools ──────────────────────────────────────────────── */}
+      <section id="tools" className="border-t border-line py-14">
+        <Reveal><SectionLabel number="05" aside="What I reach for, and what for.">Tools of the trade</SectionLabel></Reveal>
+        <Reveal stagger={0.06} className="grid gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
+          {tools.map((g) => (
+            <div key={g.group} className="border-t border-line pt-4">
+              <h3 className="text-sm font-semibold tracking-tight">{g.group}</h3>
+              <p className="mt-1 text-sm leading-6 text-ink-2">{g.items.join(' · ')}</p>
+            </div>
+          ))}
+        </Reveal>
+      </section>
+
       {/* ── Contact ────────────────────────────────────────────── */}
       <section id="contact" className="grid items-center gap-8 border-t border-line py-14 sm:grid-cols-2">
         <Reveal>
-          <SectionLabel number="05">Let’s talk</SectionLabel>
+          <SectionLabel number="06">Let’s talk</SectionLabel>
           <p className="max-w-[420px] text-base leading-7 text-ink-2">Hiring for a product design role, or want the full version of a study? Email is fastest.</p>
           <div className="mt-6 flex flex-wrap items-center gap-6">
             <a className={action} href={`mailto:${site.email}`}>{site.email} <ArrowUpRight size={16} /></a>
