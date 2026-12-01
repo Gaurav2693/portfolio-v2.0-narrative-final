@@ -131,8 +131,8 @@ export default function Home() {
         <div className="grid items-start gap-10 md:grid-cols-[1fr_272px]">
           <Reveal stagger={0.1} className="max-w-[640px] space-y-5 text-base leading-7">
             <p>Senior product designer at Infinite Computer Solutions, embedded as the only UX designer on a US telecom’s business platforms: quoting, billing, and the tools agents use on calls.</p>
-            <p>Seven years in, self-taught across design and engineering. I prototype the interfaces I design, in React, Three.js and Babylon.js, because a working thing settles an argument faster than a mock does.</p>
-            <p>I use AI heavily to build and to draw. The character on this page is generated to my own definition, and I’d rather say that than hide it.</p>
+            <p>Eight years in design, the last four-plus in UX and product design. I start with research and the data underneath the product, design the flows and the system, and stay through launch. I prototype what I design, because a working thing settles an argument faster than a mock does.</p>
+            <p>I use AI heavily across research, exploration and prototyping, and to draw. The character on this page is generated to my own definition, and I’d rather say that than hide it.</p>
             <p className="text-ink-2">Based in {site.location}.</p>
           </Reveal>
           <Reveal delay={0.2}><Clip name="bicycle" label="Gaurav riding a bicycle" className="mx-auto size-64 md:mx-0 md:size-68" /></Reveal>
@@ -145,7 +145,7 @@ export default function Home() {
       <section id="contact" className="grid items-center gap-8 border-t border-line py-14 sm:grid-cols-2">
         <Reveal>
           <SectionLabel number="05">Let’s talk</SectionLabel>
-          <p className="max-w-[420px] text-base leading-7 text-ink-2">Hiring for a design-engineer or forward-deployed role, or want the full version of a study? Email is fastest.</p>
+          <p className="max-w-[420px] text-base leading-7 text-ink-2">Hiring for a product design role, or want the full version of a study? Email is fastest.</p>
           <div className="mt-6 flex flex-wrap items-center gap-6">
             <a className={action} href={`mailto:${site.email}`}>{site.email} <ArrowUpRight size={16} /></a>
             <a className={link} href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>

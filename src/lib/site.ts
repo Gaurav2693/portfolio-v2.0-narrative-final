@@ -3,16 +3,16 @@
 
 export const site = {
   name: 'Gaurav Mishra',
-  role: 'Design Engineer',
+  role: 'Senior Product Designer',
   location: 'Bengaluru, India',
-  status: 'Open to FDE & design-engineer roles',
+  status: 'Open to Product Designer roles',
   email: 'imgaurav2693@gmail.com',
   linkedin: 'https://www.linkedin.com/in/gauravmystrey',
   github: 'https://github.com/Gaurav2693',
   resume: 'Gaurav-Mishra-Resume.pdf', // in /public; replace the file to update
   headline: ['I design systems', 'for complicated', 'decisions.'],
   subline:
-    'Enterprise telecom — billing, CPQ, agent tools. I prototype in code, so I know what a decision costs before engineering has to tell me.',
+    'Product design for high-volume products: sales quoting, billing and self-service, used by 700+ agents a day. I start from user research, take products from zero to launch with engineering, and test with working prototypes.',
 };
 
 export type CaseStudy = {
