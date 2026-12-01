@@ -71,3 +71,12 @@ export const builds: Build[] = [
 ];
 
 export const earlier = ['PlotSync', 'Exiro AI', 'UDIS', 'Still World'];
+
+// "Tools of the trade" on the home page. Only list what you actually use; interviewers ask.
+export const tools: { group: string; items: string[] }[] = [
+  { group: 'Design', items: ['Figma (components, variants, prototyping)', 'Figma Make', 'Blender'] },
+  { group: 'AI', items: ['Claude', 'GPT', 'Cursor', 'v0'] },
+  { group: 'Prototyping in code', items: ['React', 'Tailwind', 'Vercel'] },
+  { group: 'Research', items: ['User interviews', 'Workflow walkthroughs', 'Prototype tests'] },
+  { group: 'Delivery', items: ['Design systems', 'Jira', 'Notion', 'GitHub'] },
+];
