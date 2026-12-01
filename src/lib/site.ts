@@ -67,7 +67,6 @@ export const builds: Build[] = [
   { title: 'Batcave', what: 'A short film and a fully lit cave scene, built from scratch.', stack: 'Three.js', href: '#' },
   { title: 'Lanterns', what: 'Orthographic diorama told as a story, one posed beat at a time.', stack: 'Three.js · rigged character', href: '#', status: 'In progress' },
   { title: 'RONIN', what: 'Orchestration workspace for running AI agents without modes.', stack: 'React · micro-frontends', href: 'https://roninos.app', status: 'Alpha' },
-  { title: '1 Element a Day', what: 'Fifteen UI elements, each built, annotated and shipped in a day.', stack: 'React · vermilion system', href: '#' },
 ];
 
 export const earlier = ['PlotSync', 'Exiro AI', 'UDIS', 'Still World'];
