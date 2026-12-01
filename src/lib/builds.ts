@@ -42,6 +42,12 @@ export const buildPages: BuildPage[] = [
       { title: 'Stages as set pieces', body: 'Each stage is a different kind of world with its own boss. The car is at roughly half of its planned powers; the rest arrive stage by stage.' },
     ],
     screens: [
+      { src: 'builds/by1-batcar/02-pursuit-road.jpg', caption: 'Pursuit mode on the road into the Factory zone. The HUD keeps mode, drone state and speed at the edges so the road stays clear.' },
+      { src: 'builds/by1-batcar/03-factory-approach.jpg', caption: 'Coming into the Factory zone at speed, afterburner on.' },
+      { src: 'builds/by1-batcar/04-tank-lock-fire.jpg', caption: 'Tank mode: the car stops, the weapons come up, and the reticle locks targets before firing.' },
+      { src: 'builds/by1-batcar/06-tank-rear.jpg', caption: 'The same car in tank form, seen from behind on the Long Road map.' },
+      { src: 'builds/by1-batcar/05-drone-engage.jpg', caption: 'The drone undocked and engaging in the container yard.' },
+      { src: 'builds/by1-batcar/07-on-foot.jpg', caption: 'On foot: stepping out of the car mid-fight, with the drone as escort.' },
       { src: 'builds/by1-batcar/01-ch1-turnaround.jpg', caption: 'Ch1 turnaround: the courier, with the cybernetic arm and the core on his chest.' },
     ],
     links: [], // TODO: playable link when the first stage is ready
